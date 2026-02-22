@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Mr. Chakradhar Challa",
+    "position": "Chairman",
+    "bio": "Chairman & Managing Director driving innovation and partnerships.",
+    "expertise": ["Strategic Planning", "Educational Innovation", "Governance"],
+    "image": "https://picsum.photos/seed/chairman/400/400"
+  },
+  {
+    "id": 2,
+    "name": "Mr. Srinivasa Sarma",
+    "position": "COO",
+    "bio": "30 years experience in training, placement, marketing and sales.",
+    "expertise": ["Operations", "Leadership", "Execution"],
+    "image": "https://picsum.photos/seed/coo/400/400"
+  },
+  {
+    "id": 3,
+    "name": "Mr. Surendra T",
+    "position": "CFO",
+    "bio": "Financial strategist ensuring stability and growth.",
+    "expertise": ["Finance", "Planning", "Budgeting"],
+    "image": "https://picsum.photos/seed/cfo/400/400"
+  },
+  {
+    "id": 4,
+    "name": "Mr. Shaik Masthan Vali",
+    "position": "CEO",
+    "bio": "Building forward-thinking tech-driven education systems.",
+    "expertise": ["Vision", "Leadership", "EdTech"],
+    "image": "https://picsum.photos/seed/ceo/400/400"
+  },
+  {
+    "id": 5,
+    "name": "Mr. Sivaprasad Uppara",
+    "position": "CTO",
+    "bio": "Technology architect leading scalable platform innovation.",
+    "expertise": ["Architecture", "Full-Stack", "AI/ML"],
+    "image": "https://picsum.photos/seed/cto/400/400"
+  }
+]

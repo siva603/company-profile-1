@@ -1,0 +1,50 @@
+[
+  {
+    "id": "p1",
+    "college": "VNR Vignana Jyothi Institute",
+    "driveTitle": "Mega Tech Recruitment 2025",
+    "date": "October 15, 2025",
+    "studentsPlaced": "145",
+    "students": ["Rahul S.", "Priya M.", "Anita K.", "Vikram R.", "Suresh B.", "Neha P."],
+    "companies": ["Google", "Microsoft", "Amazon", "Adobe", "Oracle", "Meta"],
+    "images": [
+      "https://picsum.photos/seed/vnr1/800/800",
+      "https://picsum.photos/seed/vnr2/600/800",
+      "https://picsum.photos/seed/vnr3/800/600",
+      "https://picsum.photos/seed/vnr4/700/700",
+      "https://picsum.photos/seed/vnr5/600/600",
+      "https://picsum.photos/seed/vnr6/500/700"
+    ],
+    "highlights": [
+      "Secured 45 LPA Package",
+      "System Design Mastery",
+      "Frontend Architecture",
+      "Cloud Infrastructure",
+      "Database Optimization",
+      "Agile Methodologies"
+    ]
+  },
+  {
+    "id": "p2",
+    "college": "CBIT Hyderabad",
+    "driveTitle": "Product Engineering Drive",
+    "date": "November 22, 2025",
+    "studentsPlaced": "210",
+    "students": ["Kiran T.", "Sonia G.", "Rohan D.", "Megha L.", "Arjun V."],
+    "companies": ["ServiceNow", "Salesforce", "Uber", "Zomato", "Swiggy"],
+    "images": [
+      "https://picsum.photos/seed/cbit1/800/800",
+      "https://picsum.photos/seed/cbit2/600/800",
+      "https://picsum.photos/seed/cbit3/800/600",
+      "https://picsum.photos/seed/cbit4/700/700",
+      "https://picsum.photos/seed/cbit5/600/600"
+    ],
+    "highlights": [
+      "Product Management Role",
+      "Scalable Microservices",
+      "Real-time Data Processing",
+      "User Experience Focus",
+      "DevOps Integration"
+    ]
+  }
+]

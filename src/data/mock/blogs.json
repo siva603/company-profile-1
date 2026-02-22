@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "The Future of EdTech in 2026",
+    "description": "How AI and personalized learning are reshaping the educational landscape.",
+    "content": "Education is undergoing a massive transformation. By 2026, AI-driven personalized learning paths will be the norm rather than the exception. Students will have virtual tutors available 24/7, and curriculum will adapt in real-time to their progress and interests. At AFSMV Tech, we are at the forefront of this revolution, integrating cutting-edge tools into our training programs to ensure our students are not just learning, but mastering the skills of the future.",
+    "author": "Dr. Sarah Johnson",
+    "image": "https://picsum.photos/seed/blog1/800/600",
+    "tag": "Technology",
+    "date": "Feb 20, 2026"
+  },
+  {
+    "id": 2,
+    "title": "Mastering Full Stack Development",
+    "description": "A comprehensive guide to becoming a sought-after developer in today's market.",
+    "content": "Being a full stack developer is more than just knowing a bit of frontend and backend. It's about understanding the entire ecosystem of web development. From database optimization to responsive design and cloud deployment, the modern developer needs to be versatile. This guide explores the essential roadmap for 2026, focusing on the MERN stack and the growing importance of serverless architectures and edge computing.",
+    "author": "Mark Stevens",
+    "image": "https://picsum.photos/seed/blog2/800/600",
+    "tag": "Career",
+    "date": "Feb 15, 2026"
+  },
+  {
+    "id": 3,
+    "title": "Why Java is Still Relevant",
+    "description": "Exploring the enduring power of Java in enterprise software development.",
+    "content": "Despite the rise of newer languages, Java remains the backbone of enterprise software. Its robustness, security features, and massive ecosystem make it irreplaceable for large-scale applications. In this post, we dive into the latest features of Java 21 and beyond, and why top financial and tech institutions continue to rely on Java for their mission-critical systems. Learning Java today is still one of the best investments a developer can make.",
+    "author": "Anjali Rao",
+    "image": "https://picsum.photos/seed/blog3/800/600",
+    "tag": "Coding",
+    "date": "Feb 10, 2026"
+  }
+]

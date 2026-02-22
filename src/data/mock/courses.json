@@ -1,0 +1,184 @@
+[
+  {
+    "id": "full-stack-java",
+    "title": "Full Stack Java",
+    "description": "Master the art of building robust enterprise applications using Java, Spring Boot, and React.",
+    "image": "https://picsum.photos/seed/java-main/1200/800",
+    "features": ["Spring Boot", "Microservices", "React Integration", "Database Design"],
+    "duration": "6 Months",
+    "level": "Beginner to Advanced",
+    "syllabus": [
+      "Java Fundamentals & OOPS",
+      "Advanced Java & JDBC",
+      "Spring Framework & Spring Boot",
+      "Microservices Architecture",
+      "Frontend with React & Redux",
+      "Cloud Deployment & DevOps"
+    ],
+    "timeline": [
+      { "week": "Week 1-4", "topic": "Core Java & OOPS Concepts" },
+      { "week": "Week 5-8", "topic": "Database & Hibernate" },
+      { "week": "Week 9-12", "topic": "Spring Boot & REST APIs" },
+      { "week": "Week 13-16", "topic": "Frontend with React" },
+      { "week": "Week 17-20", "topic": "Microservices & Security" },
+      { "week": "Week 21-24", "topic": "Project & Placement Prep" }
+    ],
+    "galleryImages": [
+      "https://picsum.photos/seed/java1/800/600",
+      "https://picsum.photos/seed/java2/600/800",
+      "https://picsum.photos/seed/java3/800/800",
+      "https://picsum.photos/seed/java4/600/600"
+    ]
+  },
+  {
+    "id": "full-stack-python",
+    "title": "Full Stack Python",
+    "description": "Learn to build scalable web applications with Python, Django, and modern frontend frameworks.",
+    "image": "https://picsum.photos/seed/python-main/1200/800",
+    "features": ["Django", "FastAPI", "PostgreSQL", "React"],
+    "duration": "5 Months",
+    "level": "Beginner to Advanced",
+    "syllabus": [
+      "Python Core & Advanced",
+      "Django Web Framework",
+      "REST API with FastAPI",
+      "Frontend with React",
+      "Database Management (PostgreSQL)",
+      "Deployment with Docker"
+    ],
+    "timeline": [
+      { "week": "Week 1-4", "topic": "Python Fundamentals" },
+      { "week": "Week 5-8", "topic": "Django Framework" },
+      { "week": "Week 9-12", "topic": "React Integration" },
+      { "week": "Week 13-16", "topic": "Advanced Backend & APIs" },
+      { "week": "Week 17-20", "topic": "Capstone Project" }
+    ],
+    "galleryImages": [
+      "https://picsum.photos/seed/py1/800/600",
+      "https://picsum.photos/seed/py2/600/800",
+      "https://picsum.photos/seed/py3/800/800",
+      "https://picsum.photos/seed/py4/600/600"
+    ]
+  },
+  {
+    "id": "mern-stack",
+    "title": "MERN Stack",
+    "description": "Become a modern web developer using MongoDB, Express, React, and Node.js.",
+    "image": "https://picsum.photos/seed/mern-main/1200/800",
+    "features": ["Node.js", "Express", "MongoDB", "React & Redux"],
+    "duration": "4 Months",
+    "level": "Intermediate",
+    "syllabus": [
+      "JavaScript ES6+ & Node.js",
+      "Express.js Backend",
+      "MongoDB NoSQL Database",
+      "React Frontend Mastery",
+      "State Management with Redux",
+      "Full Stack Integration & Auth"
+    ],
+    "timeline": [
+      { "week": "Week 1-3", "topic": "Node.js & Express" },
+      { "week": "Week 4-6", "topic": "MongoDB & Mongoose" },
+      { "week": "Week 7-10", "topic": "React & Redux" },
+      { "week": "Week 11-14", "topic": "Auth & Security" },
+      { "week": "Week 15-16", "topic": "Final Project" }
+    ],
+    "galleryImages": [
+      "https://picsum.photos/seed/mern1/800/600",
+      "https://picsum.photos/seed/mern2/600/800",
+      "https://picsum.photos/seed/mern3/800/800",
+      "https://picsum.photos/seed/mern4/600/600"
+    ]
+  },
+  {
+    "id": "ai-ml",
+    "title": "AI & ML",
+    "description": "Dive deep into Artificial Intelligence and Machine Learning with Python and TensorFlow.",
+    "image": "https://picsum.photos/seed/ai-main/1200/800",
+    "features": ["Neural Networks", "Deep Learning", "NLP", "Computer Vision"],
+    "duration": "6 Months",
+    "level": "Advanced",
+    "syllabus": [
+      "Mathematics for ML",
+      "Supervised & Unsupervised Learning",
+      "Neural Networks & Deep Learning",
+      "Natural Language Processing",
+      "Computer Vision",
+      "AI Model Deployment"
+    ],
+    "timeline": [
+      { "week": "Week 1-4", "topic": "Math & Stats for AI" },
+      { "week": "Week 5-8", "topic": "Machine Learning Basics" },
+      { "week": "Week 9-12", "topic": "Deep Learning & CNNs" },
+      { "week": "Week 13-16", "topic": "NLP & Transformers" },
+      { "week": "Week 17-20", "topic": "Reinforcement Learning" },
+      { "week": "Week 21-24", "topic": "AI Capstone Project" }
+    ],
+    "galleryImages": [
+      "https://picsum.photos/seed/ai1/800/600",
+      "https://picsum.photos/seed/ai2/600/800",
+      "https://picsum.photos/seed/ai3/800/800",
+      "https://picsum.photos/seed/ai4/600/600"
+    ]
+  },
+  {
+    "id": "data-science",
+    "title": "Data Science",
+    "description": "Extract insights from data using statistical analysis, visualization, and predictive modeling.",
+    "image": "https://picsum.photos/seed/data-main/1200/800",
+    "features": ["Pandas", "Scikit-Learn", "Statistics", "Data Viz"],
+    "duration": "5 Months",
+    "level": "Intermediate",
+    "syllabus": [
+      "Data Analysis with Python",
+      "Statistical Modeling",
+      "Data Visualization (Tableau/PowerBI)",
+      "Predictive Analytics",
+      "Big Data Tools",
+      "Business Intelligence"
+    ],
+    "timeline": [
+      { "week": "Week 1-4", "topic": "Data Wrangling" },
+      { "week": "Week 5-8", "topic": "Statistical Inference" },
+      { "week": "Week 9-12", "topic": "ML for Data Science" },
+      { "week": "Week 13-16", "topic": "Data Viz & Reporting" },
+      { "week": "Week 17-20", "topic": "Industry Project" }
+    ],
+    "galleryImages": [
+      "https://picsum.photos/seed/ds1/800/600",
+      "https://picsum.photos/seed/ds2/600/800",
+      "https://picsum.photos/seed/ds3/800/800",
+      "https://picsum.photos/seed/ds4/600/600"
+    ]
+  },
+  {
+    "id": "sap-bba",
+    "title": "SAP/BBA",
+    "description": "Enterprise resource planning and business administration for modern corporate environments.",
+    "image": "https://picsum.photos/seed/sap-main/1200/800",
+    "features": ["ERP Systems", "Business Logic", "Process Management", "Reporting"],
+    "duration": "4 Months",
+    "level": "Intermediate",
+    "syllabus": [
+      "Business Process Management",
+      "SAP ERP Overview",
+      "Financial Accounting (FI)",
+      "Sales & Distribution (SD)",
+      "Materials Management (MM)",
+      "Business Analytics"
+    ],
+    "timeline": [
+      { "week": "Week 1-3", "topic": "Business Fundamentals" },
+      { "week": "Week 4-6", "topic": "SAP Navigation & FI" },
+      { "week": "Week 7-10", "topic": "SD & MM Modules" },
+      { "week": "Week 11-14", "topic": "Process Integration" },
+      { "week": "Week 15-16", "topic": "Certification Prep" }
+    ],
+    "galleryImages": [
+      "https://picsum.photos/seed/sap1/800/600",
+      "https://picsum.photos/seed/sap2/600/800",
+      "https://picsum.photos/seed/sap3/800/800",
+      "https://picsum.photos/seed/sap4/600/600"
+    ]
+  }
+]
